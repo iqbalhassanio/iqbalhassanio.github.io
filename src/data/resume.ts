@@ -5,7 +5,7 @@ export const profile = {
   phone: '+92 341 0997654',
   email: 'emiqball111@gmail.com',
   linkedin: 'https://www.linkedin.com/in/iqbalhassan/',
-  github: 'https://github.com/Iqbalhassan-1/',
+  github: 'https://github.com/iqbalhassanio/',
   whatsapp: 'https://wa.me/923410997654?text=' + encodeURIComponent('Hi Iqbal, I saw your portfolio and would like to connect.'),
   summary:
     'Frontend engineer with 4+ years building scalable, high-performance web applications in React, TypeScript, Next.js and Redux. I own frontend delivery end to end — UI architecture, API integration, real-time maps, data visualization and payment flows — for clients across Saudi Arabia, the UAE, Ukraine and West Africa.',
@@ -200,8 +200,8 @@ export const experience: {
 ];
 
 export const sideProjects = [
-  { name: '2K Unity', desc: 'Client web app with user management, real-time chat and live updates.', link: 'https://github.com/Iqbalhassan-1/2k-unity', label: 'Source' },
-  { name: 'Shopping App', desc: 'E-commerce platform with an optimized Stripe checkout.', link: 'https://github.com/Iqbalhassan-1/shopping-app', label: 'Source' },
+  { name: '2K Unity', desc: 'Client web app with user management, real-time chat and live updates.', link: 'https://github.com/iqbalhassanio/2k-unity', label: 'Source' },
+  { name: 'Shopping App', desc: 'E-commerce platform with an optimized Stripe checkout.', link: 'https://github.com/iqbalhassanio/shopping-app', label: 'Source' },
   { name: 'Game Hub', desc: 'Game discovery app built with custom hooks, public APIs and Chakra UI.', link: 'https://game-hub-web-app.vercel.app/', label: 'Live' },
 ];
 
