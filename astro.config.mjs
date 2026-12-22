@@ -1,6 +1,8 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  // Inline CSS so the built page is a single, portable HTML file.
+  site: 'https://iqbalhassan-1.github.io',
+  base: '/portfolio',
+  // Preserve inline styles for the static portfolio.
   build: { inlineStylesheets: 'always' },
 });
