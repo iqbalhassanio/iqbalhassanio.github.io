@@ -24,7 +24,9 @@ export const skills = [
   { group: 'UI & Styling', icon: 'palette', items: ['Tailwind CSS', 'Bootstrap', 'React-Bootstrap', 'Ant Design', 'Chakra UI', 'Responsive Design'] },
   { group: 'Maps & Data Viz', icon: 'map', items: ['Leaflet.js', 'D3.js', 'Sankey Diagrams', 'Real-time Dashboards'] },
   { group: 'Integrations', icon: 'plug', items: ['REST APIs', 'Stripe Payments', 'Firebase', 'Event Streaming', 'Real-time Updates'] },
-  { group: 'Cloud & Tools', icon: 'cloud', items: ['AWS', 'Azure', 'Git', 'GitHub', 'Bitbucket'] },
+  { group: 'Backend & Databases', icon: 'box', items: ['Node.js', 'NestJS', 'MongoDB', 'REST APIs', 'Document Data Modeling'] },
+  { group: 'DevOps & Cloud', icon: 'cloud', items: ['AWS', 'Azure', 'Git', 'GitHub', 'Bitbucket', 'GitHub Actions', 'CI/CD', 'Automated Deployments', 'Docker Fundamentals (Learning)'] },
+  { group: 'AI-Assisted Development', icon: 'code', items: ['Claude', 'Cursor', 'OpenAI Codex', 'OpenCode', 'Google Antigravity', 'AI-Assisted Coding', 'Refactoring & Testing'] },
   { group: 'Practices', icon: 'check', items: ['Performance Optimization', 'Caching', 'Pagination', 'Code Review', 'Agile'] },
 ];
 
